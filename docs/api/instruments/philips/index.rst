@@ -11,5 +11,5 @@ If you are interested in an instrument not included, please consider :doc:`addin
    :maxdepth: 2
 
    PM6669
-   pm6652
    pm5193
+   pm6652
