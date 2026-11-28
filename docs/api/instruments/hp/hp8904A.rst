@@ -1,0 +1,17 @@
+##################################
+HP 8904A Multifunction Synthesizer
+##################################
+
+.. autoclass:: pymeasure.instruments.hp.HP8904A
+    :members:
+    :show-inheritance:
+
+.. autoclass:: pymeasure.instruments.hp.hp8904a.HP8904AChannel
+    :members:
+    :show-inheritance:
+
+.. autoclass:: pymeasure.instruments.hp.hp8904a.Status
+    :members:
+    :undoc-members:
+
+.. autodata:: pymeasure.instruments.hp.hp8904a.ERRORS

@@ -19,6 +19,7 @@ If the instrument you are looking for is not here, also check :doc:`Agilent<../a
    hp856xx
    hp8657B
    hp8753E
+   hp8904A
    hp11713A
    hp437B
    hplegacyinstrument

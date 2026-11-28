@@ -40,6 +40,7 @@ Changed
 
 Instruments
 -----------
+- Add Hewlett Packard 8904A multifunction synthesizer.
 - Fix Yokogawa AQ6370 :code:`authenticate_ethernet` to compare responses case-insensitively (older firmware such as the AQ6370B answers in lower case) and raise :code:`ConnectionError` instead of asserting.
 
 GUI
