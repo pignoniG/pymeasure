@@ -22,4 +22,5 @@
 # THE SOFTWARE.
 #
 
+from .pm5193 import PM5193
 from .PM6669 import PM6669

@@ -1,0 +1,11 @@
+########################################
+Philips PM 5193 Programmable Synthesizer
+########################################
+
+.. autoclass:: pymeasure.instruments.philips.PM5193
+    :members:
+    :show-inheritance:
+
+.. autoclass:: pymeasure.instruments.philips.pm5193.Status
+    :members:
+    :undoc-members:
