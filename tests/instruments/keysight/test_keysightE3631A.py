@@ -68,3 +68,15 @@ def test_output_enabled():
     ) as inst:
         inst.output_enabled = True
         assert inst.output_enabled is False
+
+
+@pytest.mark.parametrize("channel", [1, 2, 3])
+def test_channel_output_enabled(channel):
+    # the E3631A has one output switch; "OUTPut 1, (@1)" is refused with error -108
+    with expected_protocol(
+        KeysightE3631A,
+        [("OUTPut 1", None),
+         (f"INST:NSEL {channel};:OUTPut?", "1")],
+    ) as inst:
+        inst.channels[channel].output_enabled = True
+        assert inst.channels[channel].output_enabled is True
