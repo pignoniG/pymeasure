@@ -1,0 +1,13 @@
+#############################
+Philips PM 6652 Timer/Counter
+#############################
+
+.. autoclass:: pymeasure.instruments.philips.PM6652
+    :members:
+    :show-inheritance:
+
+.. autoclass:: pymeasure.instruments.philips.pm6652.PM6652Channel
+    :members:
+    :show-inheritance:
+
+.. autofunction:: pymeasure.instruments.philips.pm6652.parse_reading
