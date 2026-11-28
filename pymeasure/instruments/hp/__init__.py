@@ -26,6 +26,7 @@ from .hp437b import HP437B
 from .hp856Xx import HP8560A, HP8561B
 from .hp3437A import HP3437A
 from .hp3478A import HP3478A
+from .hp6634b import HP6634B
 from .hp8116a import HP8116A
 from .hp8657b import HP8657B
 from .hp8753e import HP8753E
