@@ -40,6 +40,7 @@ Changed
 
 Instruments
 -----------
+- Add Marconi Instruments 2022D signal generator.
 - Add Hewlett Packard 8904A multifunction synthesizer.
 - Add Agilent 54624A oscilloscope.
 - Add Philips PM 6652 / PM 6654 programmable timer/counter.

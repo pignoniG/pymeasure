@@ -54,6 +54,7 @@ Instruments by manufacturer:
    kuhneelectronic/index
    lakeshore/index
    lecroy/index
+   marconi/index
    mksinst/index
    newport/index
    ni/index
