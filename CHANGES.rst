@@ -40,6 +40,7 @@ Changed
 
 Instruments
 -----------
+- Fix Keysight E3631A channel :code:`output_enabled`, which sent a command the E3631A refuses: its outputs are switched together.
 - Fix Yokogawa AQ6370 :code:`authenticate_ethernet` to compare responses case-insensitively (older firmware such as the AQ6370B answers in lower case) and raise :code:`ConnectionError` instead of asserting.
 
 GUI

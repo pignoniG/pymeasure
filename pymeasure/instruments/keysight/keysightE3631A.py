@@ -55,8 +55,11 @@ class VoltageChannel(Channel):
 
     output_enabled = Channel.control(
         "INST:NSEL {ch};:OUTPut?",
-        "OUTPut %d, (@{ch})",
-        """Control whether the channel output is enabled (boolean).""",
+        "OUTPut %d",
+        """Control whether the outputs are enabled (boolean).
+
+        The E3631A switches all three outputs together, so this is the same as
+        :attr:`KeysightE3631A.output_enabled`.""",
         validator=strict_discrete_set,
         map_values=True,
         values={True: 1, False: 0},
