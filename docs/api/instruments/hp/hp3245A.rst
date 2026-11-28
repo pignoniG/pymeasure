@@ -1,0 +1,15 @@
+#########################
+HP 3245A Universal Source
+#########################
+
+.. autoclass:: pymeasure.instruments.hp.HP3245A
+    :members:
+    :show-inheritance:
+
+.. autoclass:: pymeasure.instruments.hp.hp3245a.HP3245AChannel
+    :members:
+    :show-inheritance:
+
+.. autoclass:: pymeasure.instruments.hp.hp3245a.Status
+    :members:
+    :undoc-members:
