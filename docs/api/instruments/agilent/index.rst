@@ -18,6 +18,7 @@ If the instrument you are looking for is not here, also check :doc:`HP<../hp/ind
    agilentE5062A
    agilent34410A
    agilent34450A
+   agilent54624A
    agilent4156
    agilent4294A
    agilent33220A
