@@ -11,6 +11,7 @@ If the instrument you are looking for is not here, also check :doc:`Agilent<../a
 .. toctree::
    :maxdepth: 2
 
+   hp3245A
    hp33120A
    hp34401A
    hp3437A
