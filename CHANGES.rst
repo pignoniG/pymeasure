@@ -40,6 +40,7 @@ Changed
 
 Instruments
 -----------
+- Add Hewlett Packard 6634B DC power supply.
 - Fix Keysight E3631A channel :code:`output_enabled`, which sent a command the E3631A refuses: its outputs are switched together.
 - Add Marconi Instruments 2022D signal generator.
 - Add Hewlett Packard 8904A multifunction synthesizer.

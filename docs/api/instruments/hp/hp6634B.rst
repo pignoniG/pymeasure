@@ -1,0 +1,15 @@
+########################
+HP 6634B DC Power Supply
+########################
+
+.. autoclass:: pymeasure.instruments.hp.HP6634B
+    :members:
+    :show-inheritance:
+
+.. autoclass:: pymeasure.instruments.hp.hp6634b.QuestionableStatus
+    :members:
+    :undoc-members:
+
+.. autoclass:: pymeasure.instruments.hp.hp6634b.OperationStatus
+    :members:
+    :undoc-members:
